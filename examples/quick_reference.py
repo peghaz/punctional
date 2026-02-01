@@ -297,7 +297,6 @@ Works well with:
 
 print(__doc__)
 print("\nFor full examples, run:")
-print("  - python main.py        (basic demo)")
-print("  - python examples.py    (advanced examples)")
-print("  - python extending.py   (extension guide)")
-print("  - python tests.py       (unit tests)")
+print("  python -m examples.basics              # Basic demo")
+print("  python -m examples.extending           # Extension guide")
+print("  python -m examples.data_transformation # Advanced patterns")
