@@ -11,6 +11,7 @@ from .logical import AndFilter, OrFilter, NotFilter
 from .comparison import GreaterThan, LessThan, Equals
 from .string import ToUpper, ToLower, Contains
 from .list_filters import Map, FilterList, Reduce
+from .monads import Option, Some, Nothing, Result, Ok, Error, some, try_result
 
 __version__ = "0.1.0"
 
@@ -48,4 +49,13 @@ __all__ = [
     "Map",
     "FilterList",
     "Reduce",
+    # Monads
+    "Option",
+    "Some",
+    "Nothing",
+    "Result",
+    "Ok",
+    "Error",
+    "some",
+    "try_result",
 ]
