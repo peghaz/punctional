@@ -23,14 +23,14 @@ Whether you're building data pipelines, validation logic, or just want cleaner, 
 ## 📦 Installation
 
 ```bash
-pip install pythonprinciples
+pip install punctional
 ```
 
 Or install from source:
 
 ```bash
-git clone https://github.com/yourusername/pythonprinciples.git
-cd pythonprinciples
+git clone https://github.com/peghaz/punctional.git
+cd punctional
 pip install -e .
 ```
 

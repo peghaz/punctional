@@ -1,10 +1,60 @@
 [project]
-name = "pythonprinciples"
+name = "punctional"
 version = "0.1.0"
-description = "Add your description here"
+description = "A functional programming framework for Python — composable filters, method chaining, and expressive data pipelines with Option and Result monads."
 readme = "README.md"
 requires-python = ">=3.12"
+license = {text = "MIT"}
+authors = [
+    {name = "Mehdi Peghaz", email = "peghaz@example.com"}
+]
+keywords = [
+    "functional-programming",
+    "pipe-operator",
+    "monads",
+    "option",
+    "result",
+    "filters",
+    "composition",
+    "method-chaining",
+    "data-pipeline"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Typing :: Typed",
+]
 dependencies = []
 
+[project.urls]
+Homepage = "https://github.com/peghaz/punctional"
+Repository = "https://github.com/peghaz/punctional"
+Documentation = "https://github.com/peghaz/punctional#readme"
+Issues = "https://github.com/peghaz/punctional/issues"
+
 [dependency-groups]
-dev = ["pytest>=9.0.2"]
+dev = [
+    "pytest>=9.0.2",
+    "twine>=6.2.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["punctional"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "punctional/",
+    "README.md",
+    "LICENSE",
+    "pyproject.toml",
+]
