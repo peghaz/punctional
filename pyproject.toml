@@ -1,6 +1,6 @@
 [project]
 name = "punctional"
-version = "0.1.0"
+version = "0.1.1"
 description = "A functional programming framework for Python — composable filters, method chaining, and expressive data pipelines with Option and Result monads."
 readme = "README.md"
 requires-python = ">=3.12"

@@ -13,7 +13,7 @@ from .string import ToUpper, ToLower, Contains
 from .list_filters import Map, FilterList, Reduce
 from .monads import Option, Some, Nothing, Result, Ok, Error, some, try_result
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 __all__ = [
     # Core
